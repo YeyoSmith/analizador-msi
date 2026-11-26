@@ -1,0 +1,13 @@
+# Entorno virtual y caché de Python
+venv/
+__pycache__/
+*.pyc
+
+# Variables de entorno (contraseña de BBVA)
+.env
+
+# Ignorar todo dentro de estados_cuenta y output, manteniendo las carpetas
+estados_cuenta/*
+!estados_cuenta/.gitkeep
+output/*
+!output/.gitkeep

@@ -1,0 +1,6 @@
+pdfplumber
+pypdf
+pandas
+openpyxl
+python-dateutil
+python-dotenv
